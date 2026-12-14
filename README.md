@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.21-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
-[![Google Colab](https://img.shields.io/badge/Google%20Colab-T4%20GPU-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-T4%20GPU-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/ialibanadeem/cc-lab13-flower-image-classification/blob/main/notebooks/Cloud_Computing_Image_Classification_Lab13.ipynb)
 [![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Flowers%20Recognition-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/alxmamaev/flowers-recognition)
 
 An end-to-end **image processing and multi-class deep learning classification system** developed for **Cloud Computing Lab 13**, trained on a **Google Colab T4 GPU** using the Kaggle **Flowers Recognition** dataset (`4,317` images across `5` flower categories) and **MobileNetV2 Transfer Learning**.
@@ -203,8 +203,8 @@ Two unseen flower images uploaded from local disk (included in [`test_images/`](
 
 ```bash
 # 1. Clone the repository
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/ialibanadeem/cc-lab13-flower-image-classification.git
+cd cc-lab13-flower-image-classification
 
 # 2. Create and activate a virtual environment
 python -m venv .venv
