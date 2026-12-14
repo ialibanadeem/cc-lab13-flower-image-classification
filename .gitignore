@@ -1,0 +1,36 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Kaggle / large raw datasets (download via kagglehub or src/download_dataset.py)
+dataset/flowers/
+data/
+*.zip
+*.tar.gz
+
+# Large trained model binaries (saved to Google Drive / generated via training)
+models/*.keras
+models/*.h5
+*.h5
+*.keras
+
+# Credentials & environment variables
+.env
+kaggle.json
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
